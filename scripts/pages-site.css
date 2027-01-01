@@ -159,16 +159,39 @@ figcaption span { display: block; color: var(--muted); margin-top: 0.25rem; }
 }
 .footer-contact { display: flex; flex-direction: column; }
 .studio-link { margin-top: 1.5rem; color: var(--muted); }
-.studio { width: min(52rem, calc(100% - 2.5rem)); margin: 2rem auto 4rem; }
-.studio h1 { font-size: 3.5rem; line-height: 0.9; }
-.studio form, .studio .block { display: grid; gap: 0.75rem; margin-top: 1.5rem; }
-.studio label { display: grid; gap: 0.3rem; font-size: 0.85rem; color: var(--muted); }
-.studio input, .studio textarea, .studio select {
-  font: inherit; color: var(--ink); background: transparent;
-  border: 1px solid var(--line); padding: 0.65rem 0.75rem;
+.studio { width: min(46rem, calc(100% - 2.5rem)); margin: 2.5rem auto 6rem; }
+.studio .kicker { margin: 0; letter-spacing: 0.14em; text-transform: uppercase; font-size: 0.75rem; color: var(--muted); }
+.studio h1 { font-size: clamp(3rem, 8vw, 4.5rem); line-height: 0.9; margin-top: 0.4rem; }
+.studio h2 { font-family: var(--serif); font-size: 2.4rem; line-height: 1; margin: 0; }
+.studio .lede { color: var(--muted); max-width: 36rem; }
+.studio .stack, .studio .connect, .studio .panel { display: grid; gap: 0.45rem; }
+.studio .panel, .studio .connect { gap: 1rem; margin-top: 2.5rem; }
+.studio input, .studio select {
+  width: 100%; font: inherit; font-size: 1.15rem; color: var(--ink);
+  background: #fffdf8; border: 1px solid var(--line); padding: 0.9rem 1rem;
 }
-.studio textarea { min-height: 6rem; }
-.studio .row { display: flex; flex-wrap: wrap; gap: 0.75rem; }
-.studio .project { border-top: 1px solid var(--line); padding-top: 1rem; }
-.studio .error { color: var(--copper); }
-.studio .ok { color: #2f5d38; }
+.studio button.big, .studio label.big {
+  display: flex; align-items: center; justify-content: center;
+  min-height: 3.4rem; padding: 0 1.25rem; border: 0; cursor: pointer;
+  font: inherit; font-weight: 500; text-align: center;
+}
+.studio .copper { background: var(--copper); color: var(--on-copper); }
+.studio .dark { background: var(--ink); color: var(--on-ink); }
+.studio label.big input { display: none; }
+.studio .uploads { display: grid; gap: 0.75rem; }
+.studio .job { display: grid; gap: 0.9rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.studio .job img { width: 100%; aspect-ratio: 16/9; object-fit: cover; background: var(--paper-2); }
+.studio .text-btn {
+  justify-self: start; background: none; border: 0; padding: 0;
+  color: var(--muted); font: inherit; cursor: pointer; text-decoration: underline;
+}
+.studio .savebar {
+  position: sticky; bottom: 4.25rem; z-index: 20;
+  display: grid; gap: 0.5rem; margin-top: 2rem; padding: 1rem 0 0.25rem;
+  background: var(--paper); border-top: 1px solid var(--line);
+}
+.studio .error { color: var(--copper); min-height: 1.2em; margin: 0; }
+.studio .ready { color: #2f5d38; margin: 0; }
+@media (min-width: 700px) {
+  .studio .uploads { grid-template-columns: 1fr 1fr; }
+}

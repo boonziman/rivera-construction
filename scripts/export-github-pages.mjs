@@ -29,8 +29,8 @@ function shell({ title, body, script = "assets/site.js" }) {
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Outfit:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/site.css" />
-  ${script ? `<script src="${script}" defer></script>` : ""}
+  <link rel="stylesheet" href="assets/site.css?v=4" />
+  ${script ? `<script src="${script}?v=4" defer></script>` : ""}
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>

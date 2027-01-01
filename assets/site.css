@@ -161,7 +161,7 @@ figcaption span { display: block; color: var(--muted); margin-top: 0.25rem; }
 .studio-link { margin-top: 1.5rem; color: var(--muted); }
 .studio { width: min(46rem, calc(100% - 2.5rem)); margin: 2.5rem auto 6rem; }
 .studio .kicker { margin: 0; letter-spacing: 0.14em; text-transform: uppercase; font-size: 0.75rem; color: var(--muted); }
-.studio h1 { font-size: clamp(3rem, 8vw, 4.5rem); line-height: 0.9; margin-top: 0.4rem; }
+.studio h1 { font-size: clamp(3rem, 8vw, 4.5rem); line-height: 1; margin: 0.4rem 0 0.6rem; }
 .studio h2 { font-family: var(--serif); font-size: 2.4rem; line-height: 1; margin: 0; }
 .studio .lede { color: var(--muted); max-width: 36rem; }
 .studio .stack, .studio .connect, .studio .panel { display: grid; gap: 0.45rem; }

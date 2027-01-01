@@ -1,0 +1,274 @@
+{
+  "settings": {
+    "companyName": "Rivera Construction",
+    "tagline": "Additions, ADUs, and houses built from the ground up.",
+    "phone": "(818) 555-0148",
+    "email": "office@rivera.example",
+    "serviceArea": "Greater Los Angeles",
+    "licenseNumber": "CSLB #000000",
+    "licenseNote": "California licensed contractor",
+    "about": "Rivera Construction is a Los Angeles residential builder. The jobs are kitchens, baths, room additions, backyard ADUs, roofs, solar, pools, paint, windows, and the structure under the house — seismic bolting, foundation, and full builds from the slab up. Plans and the finished room stay on the same job.",
+    "addressLine": "Greater Los Angeles",
+    "hours": "Monday–Saturday, by appointment",
+    "heroImage": "/work/hero.jpg",
+    "heroVideo": "/work/walkthrough.mp4"
+  },
+  "categories": [
+    {
+      "slug": "additions",
+      "name": "Room additions",
+      "blurb": "Second stories and new rooms matched to the house already standing.",
+      "groupName": "Living"
+    },
+    {
+      "slug": "adus",
+      "name": "ADUs",
+      "blurb": "Backyard homes, permitted and built to live in or rent.",
+      "groupName": "Living"
+    },
+    {
+      "slug": "kitchens",
+      "name": "Kitchens",
+      "blurb": "Layout, cabinets, stone, and light — a kitchen that gets used.",
+      "groupName": "Living"
+    },
+    {
+      "slug": "bathrooms",
+      "name": "Bathrooms",
+      "blurb": "Tile, vanities, and wet rooms detailed so they stay dry.",
+      "groupName": "Living"
+    },
+    {
+      "slug": "fireplaces",
+      "name": "Fireplaces",
+      "blurb": "New fireplaces and surrounds, inside the house and out.",
+      "groupName": "Living"
+    },
+    {
+      "slug": "roofing",
+      "name": "Roofing",
+      "blurb": "Tear-offs and new roofs, with the flashing done properly.",
+      "groupName": "Site"
+    },
+    {
+      "slug": "solar",
+      "name": "Solar panels",
+      "blurb": "Panels set on a roof that was built to carry them.",
+      "groupName": "Site"
+    },
+    {
+      "slug": "pools",
+      "name": "Pools",
+      "blurb": "Residential pools and the stone and drainage around them.",
+      "groupName": "Site"
+    },
+    {
+      "slug": "patios",
+      "name": "Patios",
+      "blurb": "Covers, beams, and outdoor rooms.",
+      "groupName": "Site"
+    },
+    {
+      "slug": "cement",
+      "name": "Cement & landscape",
+      "blurb": "Flatwork, steps, and the planting that finishes a yard.",
+      "groupName": "Site"
+    },
+    {
+      "slug": "painting",
+      "name": "Painting",
+      "blurb": "Interior and exterior, prepped before the first coat.",
+      "groupName": "Site"
+    },
+    {
+      "slug": "windows",
+      "name": "Windows",
+      "blurb": "New windows and doors, set square and flashed.",
+      "groupName": "Site"
+    },
+    {
+      "slug": "fences",
+      "name": "Fences",
+      "blurb": "Wood, steel, and gates built to the line.",
+      "groupName": "Site"
+    },
+    {
+      "slug": "builds",
+      "name": "Full builds",
+      "blurb": "Houses built from the ground up.",
+      "groupName": "Structure"
+    },
+    {
+      "slug": "retrofit",
+      "name": "Bolting & foundation",
+      "blurb": "Seismic bolting, retrofit, and foundation work.",
+      "groupName": "Structure"
+    },
+    {
+      "slug": "plans",
+      "name": "Plans & blueprints",
+      "blurb": "Drawings, the permit set, and the plan the crew builds from.",
+      "groupName": "Structure"
+    }
+  ],
+  "projects": [
+    {
+      "categorySlug": "additions",
+      "title": "Second-story addition",
+      "caption": "New rooms on the original craftsman, matched at the eaves and the paint.",
+      "location": "Pasadena",
+      "image": "/work/addition.jpg",
+      "videoUrl": ""
+    },
+    {
+      "categorySlug": "adus",
+      "title": "Backyard ADU",
+      "caption": "A one-bedroom cottage with its own path off the side yard.",
+      "location": "Sherman Oaks",
+      "image": "/work/adu.jpg",
+      "videoUrl": ""
+    },
+    {
+      "categorySlug": "kitchens",
+      "title": "Oak and stone kitchen",
+      "caption": "A new layout, oak cabinets, and a stone island the family actually eats at.",
+      "location": "Culver City",
+      "image": "/work/kitchen.jpg",
+      "videoUrl": ""
+    },
+    {
+      "categorySlug": "kitchens",
+      "title": "Waterfall island",
+      "caption": "Stone wrapped down the end of the island, brass light above it.",
+      "location": "Studio City",
+      "image": "/work/kitchen-island.jpg",
+      "videoUrl": ""
+    },
+    {
+      "categorySlug": "bathrooms",
+      "title": "Limestone bath",
+      "caption": "A freestanding tub, walnut vanity, and waterproofing you do not see.",
+      "location": "Los Feliz",
+      "image": "/work/bath.jpg",
+      "videoUrl": ""
+    },
+    {
+      "categorySlug": "fireplaces",
+      "title": "Linear fireplace",
+      "caption": "A low plaster wall and a fireplace that does not take over the room.",
+      "location": "Silver Lake",
+      "image": "/work/fireplace.jpg",
+      "videoUrl": ""
+    },
+    {
+      "categorySlug": "roofing",
+      "title": "New architectural roof",
+      "caption": "Full tear-off, new underlayment, and copper at the valleys.",
+      "location": "Burbank",
+      "image": "/work/roof.jpg",
+      "videoUrl": ""
+    },
+    {
+      "categorySlug": "solar",
+      "title": "Roof-mounted solar",
+      "caption": "Panels set after the roof was ready for them, not on top of a tired one.",
+      "location": "Glendale",
+      "image": "/work/solar.jpg",
+      "videoUrl": ""
+    },
+    {
+      "categorySlug": "pools",
+      "title": "Garden pool",
+      "caption": "Pale plaster, limestone coping, and a deck that drains away from the house.",
+      "location": "Encino",
+      "image": "/work/pool.jpg",
+      "videoUrl": ""
+    },
+    {
+      "categorySlug": "patios",
+      "title": "Covered patio",
+      "caption": "A wood structure, stone floor, and a place to sit that is not an afterthought.",
+      "location": "Mar Vista",
+      "image": "/work/patio.jpg",
+      "videoUrl": ""
+    },
+    {
+      "categorySlug": "cement",
+      "title": "Steps and flatwork",
+      "caption": "Board-formed steps, a broom-finish patio, and planting after the concrete cured.",
+      "location": "Highland Park",
+      "image": "/work/hardscape.jpg",
+      "videoUrl": ""
+    },
+    {
+      "categorySlug": "painting",
+      "title": "Exterior repaint",
+      "caption": "Plaster repaired first, then a clay body color and olive trim.",
+      "location": "Santa Monica",
+      "image": "/work/paint.jpg",
+      "videoUrl": ""
+    },
+    {
+      "categorySlug": "windows",
+      "title": "Steel windows",
+      "caption": "New openings, flashed, with the garden let into the room.",
+      "location": "Los Feliz",
+      "image": "/work/windows.jpg",
+      "videoUrl": ""
+    },
+    {
+      "categorySlug": "fences",
+      "title": "Cedar and steel",
+      "caption": "Horizontal cedar, a steel gate, and a clean line at the street.",
+      "location": "Studio City",
+      "image": "/work/fence.jpg",
+      "videoUrl": ""
+    },
+    {
+      "categorySlug": "builds",
+      "title": "Hillside house",
+      "caption": "A full build: foundation, frame, and the finish you see here.",
+      "location": "Los Angeles",
+      "image": "/work/full-build.jpg",
+      "videoUrl": "/work/walkthrough.mp4"
+    },
+    {
+      "categorySlug": "retrofit",
+      "title": "Sill bolting",
+      "caption": "Foundation plates and anchors, so the house stays on its footing.",
+      "location": "Glendale",
+      "image": "/work/retrofit.jpg",
+      "videoUrl": ""
+    },
+    {
+      "categorySlug": "plans",
+      "title": "Permit set",
+      "caption": "The drawings the city stamps, and the sheets the crew builds from.",
+      "location": "Los Angeles",
+      "image": "/work/plans.jpg",
+      "videoUrl": ""
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "They matched the old craftsman so well you can't tell where the addition starts.",
+      "clientName": "Elena M.",
+      "detail": "Room addition, Pasadena"
+    },
+    {
+      "quote": "The ADU was permitted, built, and ready without us chasing the city.",
+      "clientName": "David & Priya",
+      "detail": "ADU, Sherman Oaks"
+    },
+    {
+      "quote": "The kitchen was done the week they said it would be. That almost never happens.",
+      "clientName": "Marcus L.",
+      "detail": "Kitchen, Culver City"
+    },
+    {
+      "quote": "They bolted the foundation before they opened up the bath. One crew, one schedule.",
+      "clientName": "Andre S.",
+      "detail": "Retrofit and bath, Glendale"
+    }
+  ]
+}
